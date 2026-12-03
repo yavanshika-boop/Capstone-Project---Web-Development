@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Shopping Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>StyleHub</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner" id="home">
+            <h2>Welcome to StyleHub</h2>
+            <p>Shop your favourite clothes and accessories.</p>
+            <a href="#products">Shop Now</a>
+        </section>
+
+        <section id="products">
+            <h2>Our Products</h2>
+
+            <div class="product-list">
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="White t-shirt">
+                    <h3>T-Shirt</h3>
+                    <p>Price: ₹499</p>
+                    <button type="button">Buy Now</button>
+                </article>
+
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500" alt="Blue jeans">
+                    <h3>Jeans</h3>
+                    <p>Price: ₹999</p>
+                    <button type="button">Buy Now</button>
+                </article>
+
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Red shoes">
+                    <h3>Shoes</h3>
+                    <p>Price: ₹1,499</p>
+                    <button type="button">Buy Now</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="offer">
+            <h2>Special Offer</h2>
+            <p>Get 20% off on your first order!</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" placeholder="Write a message"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>StyleHub | My Shopping Website</p>
+        <p>© 2026 StyleHub</p>
+    </footer>
+
+</body>
+</html>

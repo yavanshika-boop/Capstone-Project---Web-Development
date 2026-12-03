@@ -1,2 +1,27 @@
-# Capstone-Project---Web-Development
-A simple e-commerce shopping website made using HTML and CSS as part of Web Development Lab 5.
+# StyleHub
+
+This is my Lab 5 e-commerce website project.
+
+I made this simple shopping website using HTML and CSS.
+
+## Sections
+- Home
+- Products
+- Special offer
+- Contact form
+- Footer
+
+## What I Used
+- HTML
+- CSS
+- Flexbox
+- Grid
+- Media queries
+
+## How to Open
+1. Open the project folder.
+2. Double-click on index.html.
+3. The website will open in a browser.
+
+## Made By
+Avanshika Yadav
