@@ -25,3 +25,4 @@ I made this simple shopping website using HTML and CSS.
 
 ## Made By
 Avanshika Yadav
+https://yavanshika-boop.github.io/Capstone-Project---Web-Development/
